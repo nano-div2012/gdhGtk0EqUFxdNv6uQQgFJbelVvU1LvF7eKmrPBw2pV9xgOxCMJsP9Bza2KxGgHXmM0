@@ -1,6 +1,6 @@
 {
-  "appName": "Web App",
-  "packageName": "com.example.webapp",
+  "appName": "BanggusPlay",
+  "packageName": "id.banggusplay.aplikasi",
   "orientation": "auto",
-  "permissions": ["internet", "network_state"]
+  "permissions": []
 }
